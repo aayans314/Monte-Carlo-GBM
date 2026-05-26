@@ -1,2 +1,2 @@
 ﻿# Monte-Carlo-GBM
-![GBM](random_walk_2d.gif)
+![GBM](./random_walk_2d.gif)
